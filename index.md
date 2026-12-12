@@ -4,6 +4,10 @@
 
 Manufacturing companies must consider customer demand, inventory levels, and material availability when deciding which products to manufacture. In this project, we developed a data-driven production recommendation system using historical sales, existing demand forecasts, inventory records, production orders, and bill of materials data. We compared a rule-based scoring approach with a Random Forest classifier to determine production priorities and used mixed-integer linear programming to recommend feasible build quantities. The Random Forest outperformed the rule-based baseline, achieving an average ROC-AUC of 0.874 and an average precision of 0.510. However, scarcity stress testing showed that better production rankings do not necessarily result in different build recommendations, particularly when material shortages are severe. The system also identifies component bottlenecks that limit production. Our results highlight the importance of considering both product demand and material availability when making production decisions.
 
+## Results
+
+
+
 ## Conclusion
 
 Our goal was to develop a production recommendation system that identifies which finished goods to prioritize and how many units can be built using available materials. We combined historical sales, existing demand forecasts, inventory levels, production history, and BOM data to address both parts of this problem.
