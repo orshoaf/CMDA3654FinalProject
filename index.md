@@ -8,11 +8,11 @@ Manufacturing companies must consider customer demand, inventory levels, and mat
 
 ### Sample Output of Top 10 Production Recommended Item
 
-[Production Recommendation Output](ProductionRecExample.png)
+![Production Recommendation Output](ProductionRecExample.png)
 
 ### Sample Output of Bottleneck Items
 
-[Bottleneck Items Output](BottleneckProductionExample.png)
+![Bottleneck Items Output](BottleneckProductionExample.png)
 
 ## Conclusion
 
