@@ -36,6 +36,6 @@ Finally, we could incorporate additional manufacturing constraints, such as labo
 
 ## Paper & Presentation
 
-[View the Final Presentation](/CMDA-3654-Final-Presentation)
+[View the Final Presentation](CMDA3654FinalPresentation)
 
-[Read the Final Paper](/CMDA-3654-Final-Paper)
+[Read the Final Paper](CMDA3654FinalPaper.pdf)
