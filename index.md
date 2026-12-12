@@ -6,7 +6,13 @@ Manufacturing companies must consider customer demand, inventory levels, and mat
 
 ## Results
 
+### Sample Output of Top 10 Production Recommended Item
 
+[Production Recommendation Output](ProductionRecExample.png)
+
+### Sample Output of Bottleneck Items
+
+[Bottleneck Items Output](BottleneckProductionExample.png)
 
 ## Conclusion
 
@@ -36,6 +42,6 @@ Finally, we could incorporate additional manufacturing constraints, such as labo
 
 ## Paper & Presentation
 
-[View the Final Presentation](CMDA3654FinalPresentation)
+[View the Final Presentation](CMDA3654FinalPresentation.pdf)
 
 [Read the Final Paper](CMDA3654FinalPaper.pdf)
