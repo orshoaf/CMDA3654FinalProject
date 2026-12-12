@@ -14,6 +14,28 @@ Manufacturing companies must consider customer demand, inventory levels, and mat
 
 ![Bottleneck Items Output](BottleneckProductionExample.png)
 
+## Try it out yourself!
+
+### Code and Implementation
+
+The complete implementation of our production recommendation system and exploratory data analysis is provided through Google Colab.
+
+### Production Recommendation System
+
+The production recommendation model compares a rule-based scoring approach with a Random Forest model and incorporates an inventory-constrained optimization model to generate production recommendations.
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/orshoaf/CMDA3654FinalProject/blob/main/ProductionRecommendationCode.ipynb)
+
+#### Instructions to Run
+
+1. Connect to a Google Colab runtime.
+2. Run the initial setup cells to clone the GitHub repository and install the required dependencies.
+3. Execute the notebook cells sequentially using Runtime → Run all.
+
+All required datasets are included in the `Project Data` folder of the GitHub repository.
+
+**Source Code and Data:** [GitHub Repository](https://github.com/orshoaf/CMDA3654FinalProject)
+
 ## Conclusion
 
 Our goal was to develop a production recommendation system that identifies which finished goods to prioritize and how many units can be built using available materials. We combined historical sales, existing demand forecasts, inventory levels, production history, and BOM data to address both parts of this problem.
