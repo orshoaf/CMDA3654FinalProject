@@ -10,17 +10,17 @@ The complete implementation of our production recommendation system and explorat
 
 Both notebooks can be opened and executed using Google Colab.
 
-### Production Recommendation System
-
-The production recommendation model compares a rule-based scoring approach with a Random Forest model and incorporates an inventory-constrained optimization model to generate production recommendations.
-
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/orshoaf/CMDA3654FinalProject/blob/main/ProductionRecommendationCode.ipynb)
-
 ### Exploratory Data Analysis
 
 The exploratory data analysis notebook contains the preliminary data exploration and analysis used to understand the datasets.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/orshoaf/CMDA3654FinalProject/blob/main/ExploratoryDataAnalysis.ipynb)
+
+### Production Recommendation System
+
+The production recommendation model compares a rule-based scoring approach with a Random Forest model and incorporates an inventory-constrained optimization model to generate production recommendations.
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/orshoaf/CMDA3654FinalProject/blob/main/ProductionRecommendationCode.ipynb)
 
 ### Instructions to Run
 
